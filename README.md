@@ -9,6 +9,8 @@ Your **v**endure admin-api graphql query **ex**ecutor. CLI tool and MCP server f
 
 Use `vex` from your terminal to manage products, customers, and orders — or connect it as an MCP server so Claude can do it for you.
 
+Built and maintained by [SpaceParrots](https://spaceparrots.de/en/tools/vex).
+
 ## Features
 
 - **Environment management** — add, switch, configure, and health-check multiple Vendure instances

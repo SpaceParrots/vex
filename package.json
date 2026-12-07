@@ -1,6 +1,7 @@
 {
   "name": "@spaceparrots/vex",
   "version": "1.2.0",
+  "mcpName": "io.github.SpaceParrots/vex",
   "description": "CLI tool and MCP server for Vendure Admin API",
   "type": "module",
   "main": "dist/index.js",
@@ -30,6 +31,7 @@
     "README.md",
     "LICENSE"
   ],
+  "homepage": "https://spaceparrots.de/en/tools/vex",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/SpaceParrots/vex.git"
