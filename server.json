@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.SpaceParrots/vex",
+  "title": "vex for Vendure",
+  "description": "Vendure Admin GraphQL API as MCP tools: products, customers, orders, schema lookup and raw GraphQL.",
+  "websiteUrl": "https://spaceparrots.de/en/tools/vex",
+  "repository": {
+    "url": "https://github.com/SpaceParrots/vex",
+    "source": "github"
+  },
+  "version": "1.2.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@spaceparrots/vex",
+      "version": "1.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "VEX_ENV",
+          "description": "Name of the vex environment to use. Defaults to a project link for the working directory, else the active one.",
+          "format": "string",
+          "isRequired": false
+        },
+        {
+          "name": "VEX_TOOLS",
+          "description": "Tool surface: full registers all tools, lean (alias minimal) only the universal interface.",
+          "format": "string",
+          "isRequired": false,
+          "default": "full",
+          "choices": ["full", "lean", "minimal"]
+        },
+        {
+          "name": "VEX_PRETTY_JSON",
+          "description": "Set to 1 to pretty-print MCP responses (more tokens, useful for debugging).",
+          "format": "string",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
