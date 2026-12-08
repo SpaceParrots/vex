@@ -1,6 +1,6 @@
 {
   "name": "@spaceparrots/vex",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "mcpName": "io.github.SpaceParrots/vex",
   "description": "CLI tool and MCP server for Vendure Admin API",
   "type": "module",
