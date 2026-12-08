@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/SpaceParrots/vex/compare/v1.2.0...v1.2.1) (2026-12-08)
+
+
+### Miscellaneous Chores
+
+* release 1.2.1 ([#77](https://github.com/SpaceParrots/vex/issues/77)) ([a1cd6d3](https://github.com/SpaceParrots/vex/commit/a1cd6d32c4000317ac48e94e1a71b1387904aa73))
+
 ## [1.2.0](https://github.com/SpaceParrots/vex/compare/v1.1.1...v1.2.0) (2026-11-16)
 
 

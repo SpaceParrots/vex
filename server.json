@@ -8,12 +8,12 @@
     "url": "https://github.com/SpaceParrots/vex",
     "source": "github"
   },
-  "version": "1.2.0",
+  "version": "1.2.1",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@spaceparrots/vex",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "transport": {
         "type": "stdio"
       },
@@ -30,7 +30,11 @@
           "format": "string",
           "isRequired": false,
           "default": "full",
-          "choices": ["full", "lean", "minimal"]
+          "choices": [
+            "full",
+            "lean",
+            "minimal"
+          ]
         },
         {
           "name": "VEX_PRETTY_JSON",
